@@ -1,0 +1,167 @@
+
+.my-coupons-tab {
+  width: 100%;
+}
+
+.my-coupons-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.my-coupons-header h2 {
+  font-size: 23px;
+  margin: 0 0 8px;
+  color: #171717;
+}
+
+.my-coupons-header p {
+  color: #777;
+  margin: 0;
+  font-size: 14px;
+}
+
+.my-coupons-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  background: #f5f1e9;
+  color: #72552e;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.coupons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.coupon-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+  transition: box-shadow 0.2s ease;
+}
+
+.coupon-card:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.coupon-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.coupon-discount {
+  background: #171717;
+  color: white;
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.coupon-active {
+  color: #16834b;
+  background: #e9f8ef;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.coupon-card h3 {
+  font-size: 19px;
+  letter-spacing: 1.5px;
+  margin: 0 0 8px;
+  color: #222;
+}
+
+.coupon-description {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.6;
+  min-height: 42px;
+  margin-bottom: 18px;
+}
+
+.coupon-details {
+  border-top: 1px dashed #ddd;
+  border-bottom: 1px dashed #ddd;
+  padding: 13px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.coupon-details div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #666;
+  font-size: 12px;
+}
+
+.coupon-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.coupon-code-label {
+  font-size: 10px;
+  color: #999;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.coupon-copy-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #171717;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 13px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.coupon-copy-button:hover {
+  background: #444;
+}
+
+.coupons-empty {
+  text-align: center;
+  padding: 55px 20px;
+  color: #888;
+}
+
+.coupons-empty h3 {
+  color: #222;
+}
+
+@media (max-width: 650px) {
+  .coupons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-coupons-header {
+    align-items: flex-start;
+  }
+}

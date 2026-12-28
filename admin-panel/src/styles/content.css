@@ -1,0 +1,432 @@
+/* ==========================================================================
+   KILLEON BAGS ADMIN — CONTENT MANAGEMENT & LIVE PREVIEW STYLES
+   Used across Homepage, About Us, Contact Us, Policies, FAQs, Footer & Settings.
+   ========================================================================== */
+
+/* ─── Editor Header Bar & Actions ────────────────────────────────────────── */
+.content-page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  background-color: var(--color-white);
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.content-page-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.content-page-title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary-chocolate);
+  margin: 0;
+}
+
+.content-page-subtitle {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.content-view-toggle {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-cream-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 3px;
+  gap: 2px;
+}
+
+.content-view-btn {
+  padding: 6px 14px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+.content-view-btn:hover {
+  color: var(--color-primary-chocolate);
+}
+
+.content-view-btn.active {
+  background-color: var(--color-white);
+  color: var(--color-primary-chocolate);
+  font-weight: var(--font-weight-semibold);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ─── Split Editor / Preview Layout ──────────────────────────────────────── */
+.content-split-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+@media (min-width: 1024px) {
+  .content-split-layout.with-preview {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.content-preview-pane {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-md));
+  max-height: calc(100vh - var(--header-height) - var(--space-xl));
+  overflow-y: auto;
+  background-color: var(--color-cream-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.content-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ─── Customer Live Simulation Container ─────────────────────────────────── */
+.customer-sim-box {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.customer-sim-navbar {
+  background-color: var(--color-dark-chocolate);
+  color: var(--color-white);
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+}
+
+.customer-sim-brand {
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--color-white);
+}
+
+/* Hero Section Preview */
+.customer-sim-hero {
+  background-color: var(--color-dark-chocolate);
+  color: var(--color-white);
+  padding: 2.25rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.customer-sim-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-warm-accent-light);
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+
+.customer-sim-hero-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-white);
+  margin-bottom: 10px;
+}
+
+.customer-sim-hero-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-text-inverse-muted);
+  margin-bottom: 16px;
+  max-width: 480px;
+}
+
+.customer-sim-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.customer-sim-btn-primary {
+  background-color: var(--color-warm-accent);
+  color: var(--color-white);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.customer-sim-btn-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--color-white);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Card simulation */
+.customer-sim-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+}
+
+/* ─── Toggle Switch Control ──────────────────────────────────────────────── */
+.toggle-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle-switch input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-track {
+  width: 40px;
+  height: 22px;
+  background-color: var(--color-border);
+  border-radius: 999px;
+  position: relative;
+  transition: background-color var(--transition-fast);
+}
+
+.toggle-track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  background-color: var(--color-white);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+}
+
+.toggle-switch input:checked + .toggle-track {
+  background-color: var(--color-warm-accent);
+}
+
+.toggle-switch input:checked + .toggle-track::after {
+  transform: translateX(18px);
+}
+
+.toggle-label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+/* ─── Structured Items List & Cards ──────────────────────────────────────── */
+.item-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.item-card-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  background-color: var(--color-cream-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-md);
+  transition: border-color var(--transition-fast);
+}
+
+.item-card-row:hover {
+  border-color: var(--color-warm-accent);
+}
+
+.item-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ─── Policy Structured Document ─────────────────────────────────────────── */
+.policy-doc-preview {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+}
+
+.policy-doc-alert {
+  background-color: var(--color-warning-bg);
+  border: 1px solid #f4c97a;
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-lg);
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.policy-doc-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-primary-chocolate);
+  margin-bottom: 6px;
+}
+
+.policy-doc-meta {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.policy-doc-section {
+  margin-bottom: var(--space-lg);
+}
+
+.policy-doc-section h4 {
+  color: var(--color-primary-chocolate);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+/* ─── FAQ Accordion Simulator ────────────────────────────────────────────── */
+.faq-accordion-item {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-sm);
+  background-color: var(--color-white);
+  overflow: hidden;
+}
+
+.faq-accordion-header {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary-chocolate);
+  background-color: var(--color-cream-bg);
+}
+
+.faq-accordion-body {
+  padding: 12px 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  border-top: 1px solid var(--color-border);
+}
+
+/* ─── Footer Live Simulation ─────────────────────────────────────────────── */
+.footer-sim {
+  background-color: var(--color-dark-chocolate);
+  color: var(--color-white);
+  padding: 1.5rem 1.25rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+}
+
+.footer-sim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-sim-col-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--color-warm-accent-light);
+  margin-bottom: 8px;
+}
+
+.footer-sim-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-sim-link {
+  color: var(--color-text-inverse-muted);
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.footer-sim-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 10px;
+  color: var(--color-text-inverse-muted);
+}

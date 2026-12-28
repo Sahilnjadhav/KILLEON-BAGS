@@ -1,0 +1,148 @@
+/**
+ * KILLEON BAGS Seed Data
+ * Comprehensive catalog featuring 15 distinct categories with primary focus on
+ * Executive Office Bags, Laptop Bags, Business Briefcases, Backpacks, College Bags, and Travel Gear.
+ */
+
+export const INITIAL_CATEGORIES = [
+  {
+    id: 'cat-office-bags',
+    name: 'Office Bags',
+    slug: 'office-bags',
+    description: 'Sleek executive briefcases and messenger bags tailored for the modern corporate professional.',
+    imageUrl: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80',
+    itemCount: 4,
+    featured: true,
+  },
+  {
+    id: 'cat-laptop-bags',
+    name: 'Laptop Bags',
+    slug: 'laptop-bags',
+    description: 'Shockproof padded compartments engineered to secure 13" to 17" laptops, tablets and electronics.',
+    imageUrl: 'https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=800&q=80',
+    itemCount: 4,
+    featured: true,
+  },
+  {
+    id: 'cat-business-briefcases',
+    name: 'Business Briefcases',
+    slug: 'business-briefcases',
+    description: 'Timeless structured attache cases, hard-sided briefcases, and lawyer portfolios crafted from full-grain leather.',
+    imageUrl: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80',
+    itemCount: 4,
+    featured: true,
+  },
+  {
+    id: 'cat-backpacks',
+    name: 'Backpacks',
+    slug: 'backpacks',
+    description: 'All-terrain adventure packs, rainproof executive daypacks, and modular multi-pocket carryalls.',
+    imageUrl: 'https://images.unsplash.com/photo-1509762774605-f07235a08f1f?auto=format&fit=crop&w=800&q=80',
+    itemCount: 4,
+    featured: true,
+  },
+  {
+    id: 'cat-college-bags',
+    name: 'College Bags',
+    slug: 'college-bags',
+    description: 'Trendy, aesthetic canvas and tech-ready backpacks designed for everyday campus life and study gear.',
+    imageUrl: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80',
+    itemCount: 4,
+    featured: true,
+  },
+  {
+    id: 'cat-school-bags',
+    name: 'School Bags',
+    slug: 'school-bags',
+    description: 'Ergonomic, spine-protecting, and ultra-durable school bags for students of all grades.',
+    imageUrl: 'https://images.unsplash.com/photo-1577733966973-d680bffd2e80?auto=format&fit=crop&w=800&q=80',
+    itemCount: 4,
+    featured: true,
+  },
+  {
+    id: 'cat-travel-bags',
+    name: 'Travel Bags',
+    slug: 'travel-bags',
+    description: 'Spacious weekenders and expandable luggage crafted for domestic and international escapades.',
+    imageUrl: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: true,
+  },
+  {
+    id: 'cat-duffel-bags',
+    name: 'Duffel Bags',
+    slug: 'duffel-bags',
+    description: 'Heavyweight waxed canvas and distressed leather cylindrical overnight duffels.',
+    imageUrl: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: true,
+  },
+  {
+    id: 'cat-sling-bags',
+    name: 'Sling Bags',
+    slug: 'sling-bags',
+    description: 'Compact hands-free cross-body bags crafted for urban commuters and light travel.',
+    imageUrl: 'https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: true,
+  },
+  {
+    id: 'cat-gym-bags',
+    name: 'Gym Bags',
+    slug: 'gym-bags',
+    description: 'Ventilated shoe compartments, wet pocket dividers, and odor-resistant workout gear bags.',
+    imageUrl: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: false,
+  },
+  {
+    id: 'cat-wallets-accessories',
+    name: 'Wallets & Accessories',
+    slug: 'wallets-and-accessories',
+    description: 'RFID-protected bifold wallets, cardholders, passport sleeves, and luggage tags.',
+    imageUrl: 'https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: false,
+  },
+  {
+    id: 'cat-luggage-trolleys',
+    name: 'Luggage & Trolley Bags',
+    slug: 'luggage-and-trolley-bags',
+    description: 'Ultra-lightweight polycarbonate hard-shell suitcases with 360-degree silent spinner wheels.',
+    imageUrl: 'https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: false,
+  },
+  {
+    id: 'cat-shopping-bags',
+    name: 'Shopping Bags',
+    slug: 'shopping-bags',
+    description: 'Eco-conscious reusable cotton, jute, and waterproof totes for everyday market runs.',
+    imageUrl: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80',
+    itemCount: 2,
+    featured: false,
+  },
+  {
+    id: 'cat-ladies-purses',
+    name: "Ladies' Purses",
+    slug: 'ladies-purses',
+    description: 'Delicate clutches, evening purses, and structured wallets with opulent metal hardware.',
+    imageUrl: 'https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: false,
+  },
+  {
+    id: 'cat-handbags',
+    name: 'Handbags',
+    slug: 'handbags',
+    description: 'Classic shoulder totes and tailored satchels designed for sophisticated daywear.',
+    imageUrl: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80',
+    itemCount: 3,
+    featured: false,
+  },
+];
+
+// All static products have been completely removed.
+// Products are fetched dynamically from the backend MongoDB database.
+export const INITIAL_PRODUCTS = [];
+export const PRODUCTS = [];
